@@ -2,6 +2,6 @@ git clone https://github.com/codingacharya/sound-to-shape.git
 
 cd sound-to-shape
 
-pip install streamlit numpy scipy matplotlib
+pip install -r requirements.txt
 
 streamlit run sound.py
